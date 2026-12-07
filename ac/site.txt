@@ -1,0 +1,23 @@
+; Observatory site - FALLBACK values and options for the ACP web tiddlers (site.asp, skychart.asp, ...)
+; Location values are used only for items ACP cannot supply (telescope disconnected, preference empty).
+; Format: key = value      Text after ; is a comment.
+;
+; Live sources tried first (see site.asp):
+;   name        ACP Preferences > Observatory "Name" (Prefs.SiteName), then registry
+;   latitude    prefer = acp:       ACP site, registry, telescope, last telescope values (site-cache.txt)
+;   longitude   prefer = telescope: telescope first, then as above
+;   elevation   telescope (0 = unknown), registry, site-cache.txt
+;   timezone    tzsource = auto: clock of the observatory PC (Windows time zone, DST included)
+;   daylight    tzsource = file: timezone + daylight below
+;   temperature ACP Preferences (Prefs.SiteTemperature)
+
+name        = My Observatory
+latitude    = 45.00	; degrees, north +
+longitude   = 9.00	; degrees, east +
+elevation   = 100		; metres above sea level (empty = unknown)
+timezone    = 1		; standard-time offset, hours from UTC, east +
+daylight    = yes		; does the site use daylight saving? yes/no (EU rule north, AU rule south)
+tzname      = Europe/Rome	; time zone name (IANA) for display and web widgets
+tzsource    = auto		; auto = observatory PC clock, file = always use timezone/daylight above
+prefer      = acp		; acp | telescope - main source for latitude/longitude
+temperature = 15		; degrees C, for refraction when ACP has none
