@@ -3,7 +3,6 @@
 A web tiddler for the [ACP Observatory Control](https://acpx.dc3.com/) web UI that shows every ACP Scheduler plan in one table: what can run tonight, when, and why the rest cannot. It also lets administrators clean up the Scheduler database.
 
 Author: Marco Lorenzi, [www.glitteringlights.com](https://www.glitteringlights.com)
-Based on `GenDeferredPlans.vbs`, `CleanScheduler.vbs` and `EmptyScheduler.vbs` by Angus Lau.
 
 ## About ACP
 
